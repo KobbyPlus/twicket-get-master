@@ -1,0 +1,33 @@
+{
+  "api_key": "", 
+  "events": [
+    { "url": "https://www.twickets.live/event/1535073546361905152" }
+  ],
+  "max_price": 100.00,
+  "min_quantity": 1,
+  "alert_methods": ["discord"],
+  "discord_webhook": "https://discord.com/api/webhooks/YOUR/WEBHOOK",
+  "smtp": {
+    "host": "smtp.example.com",
+    "port": 587,
+    "starttls": true,
+    "username": "you@example.com",
+    "password": "password",
+    "from": "you@example.com",
+    "to": "me@example.com"
+  },
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "check_interval_seconds": 30,
+  "safe_mode": true,
+  "min_interval_seconds": 1,
+  "fast_manual_assist": true,
+  "open_browser": true,
+  "play_sound": true,
+  "sound_file": null,
+  "buy_button_text": "Buy manually here",
+  "db_file": "seen_listings.db",
+  "user_agent": "twicket-monitor/1.0"
+}
