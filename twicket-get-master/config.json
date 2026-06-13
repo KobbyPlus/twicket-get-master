@@ -1,0 +1,39 @@
+{
+  "api_key": "83d6ec0c-54bb-4da3-b2a1-f3cb47b984f1",
+  "events": [
+    {
+      "url": "https://www.twickets.live/en/event/1989379711574216704"
+    }
+  ],
+  "max_price": 100.00,
+  "min_quantity": 1,
+  "alert_methods": [],
+  "discord_webhook": "",
+  "smtp": {
+    "host": "smtp.example.com",
+    "port": 587,
+    "starttls": true,
+    "username": "you@example.com",
+    "password": "password",
+    "from": "you@example.com",
+    "to": "me@example.com"
+  },
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "check_interval_seconds": 30,
+  "use_flaresolverr": true,
+  "flaresolverr_url": "http://localhost:8191",
+  "safe_mode": true,
+  "min_interval_seconds": 1,
+  "fast_manual_assist": true,
+  "open_browser": true,
+  "play_sound": true,
+  "sound_file": null,
+  "buy_button_text": "Buy manually here",
+  "db_file": "seen_listings.db",
+  "user_agent": "twicket-monitor/1.0"
+  ,"save_playwright_captures": true
+  ,"capture_dir": "playwright_captures"
+}
